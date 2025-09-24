@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    background-color: white
+}
+.container {
+    background-color: rgb(221, 221, 225);
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+.login {
+    font-size: 25px;
+}
+.input {
+    margin-bottom: 10px;
+    padding: 5px 20px 5px 20px;
+    outline: none;
+}
+button {
+    padding: 5px 85px 5px 85px;
+    background-color: green;
+    border-style: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.text {
+    color: black;
+}
+a {
+    color: blue;
+    text-decoration: none;
+    margin-left: 5px;
+}
